@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use the GIZAH theoretical corpus in your research, please cite it using these metadata."
+title: "GIZAH (!i Summ): Interdisciplinary Theoretical Corpus on the 1/504 -> 504 Discrete Invariant"
+version: 1.0.0
+doi: 10.5281/zenodo.25023626
+date-released: 2026-12-09
+url: "https://https://github.com"
+repository-code: "https://github.com{repo}"
+license: MIT
+authors:
+  - alias: "ma555ter"
+    name: "Sergey Loginov"
+keywords:
+  - celestial-mechanics
+  - non-equilibrium-thermodynamics
+  - metrology
+  - cavity-acoustics
+  - mobius-torus
+  - psl2-7
+  - discrete-invariant-504
